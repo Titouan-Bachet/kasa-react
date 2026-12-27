@@ -10,5 +10,31 @@
 }
 
 .footer-text {
-  font-size: 24px;
+    font-size: 24px;
+}
+
+
+/*Responsive mobile*/
+
+@media (max-width: 768px) {
+    
+    .footer {
+        gap: 0px;
+    }
+    
+    .footer-logo {
+        width: 122px;
+    }
+
+  .footer-text {
+    font-size: 12px;
+    max-width: 134px;
+    text-align: center;
+    font-weight: 500;
+    line-height: 1.43;
+    height: 46px;
+    display: flex;
+    align-items: flex-end;
+  }
+
 }

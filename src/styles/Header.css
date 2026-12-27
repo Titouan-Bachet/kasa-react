@@ -17,3 +17,25 @@
   color: #000000;
   text-decoration: none;
 }
+
+/*Responsive mobile*/
+
+@media (max-width: 768px) {
+  .header {
+    padding: 20px 20px 0;
+  }
+
+  .header-logo {
+    width: 145px;
+  }
+
+  .header-nav {
+    gap: 26px;
+  }
+
+  .header-nav a {
+    font-size: 12px;
+    text-transform: uppercase;
+  }
+  
+}
