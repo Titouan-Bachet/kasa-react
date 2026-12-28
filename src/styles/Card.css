@@ -25,3 +25,12 @@
   font-size: 18px;
   font-weight: 700;
 }
+
+/*Responsive mobile*/ 
+
+@media (max-width: 768px) {
+  .card {
+    width: 100%;
+    height: 225px;
+  }
+}

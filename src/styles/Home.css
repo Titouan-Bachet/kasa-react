@@ -9,3 +9,16 @@
   row-gap: 50px;
   justify-content: space-between;
 }
+
+/*Responsive mobile*/
+
+@media (max-width: 768px) {
+  .gallery {
+    margin: 22px 20px 27px;
+    padding: 0;
+    background-color: transparent;
+    border-radius: 0;
+    grid-template-columns: 1fr;
+    row-gap: 20px;
+  }
+}
