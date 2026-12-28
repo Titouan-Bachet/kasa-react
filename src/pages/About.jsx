@@ -1,7 +1,11 @@
+import Banner from "../components/Banner"
+import bannerAbout from "../assets/banner-about.jpg"
+
+
 const About = () => {
-    return (
-        <h1>À propos</h1>
-    )
+  return (
+    <Banner image={bannerAbout} />
+  )
 }
 
 export default About
