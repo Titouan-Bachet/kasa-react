@@ -1,32 +1,54 @@
 .banner {
-  position: relative;
-  height: 223px;
-  margin: 50px 100px 0;
-  border-radius: 25px;
-  overflow: hidden;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+    position: relative;
+    height: 223px;
+    margin: 50px 100px 0;
+    border-radius: 25px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
 }
 
 .banner-text {
-  position: relative;
-  color: #FFFFFF;
-  font-size: 48px;
-  font-weight: 700;
+    position: relative;
+    color: #FFFFFF;
+    font-size: 48px;
+    font-weight: 700;
 }
 
 .banner-image {
-  position: absolute;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 .banner-overlay {
-  position: absolute;
-  width: 100%;
-  height: 100%;
-  background-color: rgba(0, 0, 0, 0.6);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+/*Responsive mobile*/
+
+@media (max-width: 768px) {
+    .banner {
+        height: 111px;
+        margin: 27px 20px 0;
+        border-radius: 10px;
+        justify-content: flex-start;
+        padding-left: 16px;
+    }
+
+    .banner-text {
+        font-size: 24px;
+        max-width: 225px;
+        line-height: 1;
+    }
 }
