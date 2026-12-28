@@ -1,4 +1,5 @@
 import { Link } from 'react-router'
+import '../styles/Card.css'
 
 const Card = ({ id, title, cover }) => {
   return (
