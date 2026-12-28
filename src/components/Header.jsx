@@ -1,4 +1,4 @@
-import { Link } from 'react-router'
+import { NavLink } from 'react-router'
 import logo from '../assets/logo.svg'
 import '../styles/Header.css'
 
@@ -7,8 +7,8 @@ const Header = () => {
     <header className='header'>
       <img  className='header-logo' src={logo} alt="Kasa" />
       <nav className='header-nav'>
-        <Link to="/">Accueil</Link>
-        <Link to="/about">A Propos</Link>
+        <NavLink to="/">Accueil</NavLink>
+        <NavLink to="/about">A Propos</NavLink>
       </nav>
     </header>
   )

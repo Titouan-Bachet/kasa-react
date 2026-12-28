@@ -18,6 +18,10 @@
   text-decoration: none;
 }
 
+.header-nav a.active {
+  text-decoration: underline;
+}
+
 /*Responsive mobile*/
 
 @media (max-width: 768px) {
