@@ -35,6 +35,10 @@
     background-color: rgba(0, 0, 0, 0.6);
 }
 
+.banner-overlay.light {
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
 /*Responsive mobile*/
 
 @media (max-width: 768px) {

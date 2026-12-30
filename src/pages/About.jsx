@@ -26,7 +26,7 @@ const aboutList = [
 const About = () => {
   return (
     <main>
-      <Banner image={bannerAbout} />
+      <Banner image={bannerAbout} light />
       <section className="about-collapses">
         {aboutList.map((about) => (
           <Collapse

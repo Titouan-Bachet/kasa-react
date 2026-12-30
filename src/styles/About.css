@@ -5,3 +5,13 @@
   flex-direction: column;
   gap: 30px;
 }
+
+
+/*Responsive mobile*/
+
+@media (max-width: 768px) {
+  .about-collapses {
+    margin: 19px 20px;
+    gap: 20px;
+  }
+}
