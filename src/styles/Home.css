@@ -4,10 +4,9 @@
   background-color: #F6F6F6;
   border-radius: 25px;
   display: grid;
-  grid-template-columns: repeat(3, 340px);
+  grid-template-columns: repeat(3, 1fr);
   column-gap: 60px;
   row-gap: 50px;
-  justify-content: space-between;
 }
 
 /*Responsive mobile*/

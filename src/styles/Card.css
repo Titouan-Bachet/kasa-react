@@ -24,6 +24,8 @@
   color: #FFFFFF;
   font-size: 18px;
   font-weight: 700;
+  width: 100%;
+  aspect-ratio: 1;
 }
 
 /*Responsive mobile*/ 
