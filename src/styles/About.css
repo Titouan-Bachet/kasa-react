@@ -1,0 +1,7 @@
+.about-collapses {
+  max-width: 1023px;
+  margin: 38px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}

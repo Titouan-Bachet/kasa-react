@@ -1,6 +1,7 @@
 import Banner from "../components/Banner"
 import bannerAbout from "../assets/banner-about.jpg"
 import Collapse from "../components/Collapse"
+import '../styles/About.css'
 
 const aboutList = [
   {
